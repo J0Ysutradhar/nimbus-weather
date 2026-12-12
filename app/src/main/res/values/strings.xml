@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nimbus Weather</string>
+    <string name="widget_description">Live weather, air quality and the next hours — resize for more detail.</string>
+</resources>
